@@ -1,0 +1,5 @@
+﻿{
+  RegularProperty: John,
+  PropertyWithBackingField: Smith,
+  AnotherPropertyWithBackingField: Johnson
+}
