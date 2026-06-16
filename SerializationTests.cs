@@ -8,7 +8,7 @@ public class SerializationTests
     [Fact]
     public Task CanSerialize()
     {
-        var dto = new Dto1 { RegularProperty = "John", IgnoredProperty = "Doe" };
+        var dto = new Dto1 { RegularProperty = "John", IgnoredProperty = "Doe", InternalSetProperty = "Internal" };
         dto.UpdateBackingField("Smith");
         dto.UpdateAnotherBackingField("Johnson");
         var json = JsonSerializer.Serialize(dto, new JsonSerializerOptions
@@ -26,7 +26,8 @@ public class SerializationTests
         {
           "RegularProperty": "John",
           "AnotherPropertyWithBackingField": "Johnson",
-          "_backingField": "Smith"
+          "_backingField": "Smith",
+          "InternalSetProperty": "Internal"
         }
         """;
         
@@ -71,4 +72,7 @@ public class Dto1
     {
         _anotherBackingField = value;
     }
+
+    [JsonInclude]
+    public string InternalSetProperty { get; internal set; }
 }

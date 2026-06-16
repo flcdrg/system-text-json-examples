@@ -1,5 +1,6 @@
 ﻿{
   RegularProperty: John,
   PropertyWithBackingField: Smith,
-  AnotherPropertyWithBackingField: Johnson
+  AnotherPropertyWithBackingField: Johnson,
+  InternalSetProperty: Internal
 }

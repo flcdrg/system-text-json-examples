@@ -1,5 +1,6 @@
 ﻿{
   "RegularProperty": "John",
   "AnotherPropertyWithBackingField": "Johnson",
+  "InternalSetProperty": "Internal",
   "_backingField": "Smith"
 }
